@@ -35,3 +35,7 @@
 - ✅ Ejecución — servicios: Docker Compose declara frontend y backend, y publica sus puertos 5173 y 8000, además del puerto de depuración 5678 para backend. docker-compose.yml -> Comprobado el docker-compose.yml y coincide con la informacion proporcionada
 - ✅ Ejecución — comando: el README indica iniciar ambos servicios con docker compose up --build. README.md -> El escueto readme del proyecto indica el comando y a sido probado.
 - ✅ Ejecución — procesos: el contenedor frontend ejecuta Vite en el puerto 5173 y el backend ejecuta Uvicorn en el puerto 8000 con recarga y debugpy escuchando en 5678. frontend/Dockerfile, backend/Dockerfile ✅
+
+Revisadas: 7. Confirmadas: 5. Discutidas en parte: 2.
+Las dos eran del periodo: que no llegaba a 12 meses de 2026, y que el mes en curso sí tiene datos, pero con el año anterior.
+Qué hice: comprobarlo en backend/app/routes.py y corregir las dos.
